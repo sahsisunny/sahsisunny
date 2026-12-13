@@ -22,15 +22,30 @@
 
 ### Shipped & Featured
 
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Paisio](https://github.com/sahsisunny/paisio)** | Private, offline-first personal ledger, Splitwise-style group splits, and loan/EMI manager with NL quick-add & encrypted backups. | `React Native` `Expo 58` `SQLite` | [Repo](https://github.com/sahsisunny/paisio) · [Site](https://paisio.sunnysahsi.com) · [Play Store](https://play.google.com/store/apps/details?id=com.sunnysahsi.paisio) |
-| **[Sourcebound](https://github.com/sahsisunny/sourcebound)** | Privacy-first multi-user RAG "chat with your documents" with table-safe PDF parsing, hybrid RRF & server-verified citations. | `Next.js` `Express` `pgvector` | [Repo](https://github.com/sahsisunny/sourcebound) |
-| **[Dewey](https://github.com/sahsisunny/dewey)** | 100% on-device macOS file organizer with spatial sorting canvas, Apple Foundation Models, Vision OCR & Touch ID vault. | `Swift 6` `SwiftUI` `FTS5` | [Repo](https://github.com/sahsisunny/dewey) · [v1.0.0](https://github.com/sahsisunny/dewey/releases/tag/v1.0.0) |
-| **[Vivah Manager](https://github.com/sahsisunny/vivah-manager)** | Offline-first Indian wedding planner for rituals, budgets, guests, Vyavhar register & native Android local SIM bulk SMS. | `React Native` `Drizzle` `SQLite` | [Repo](https://github.com/sahsisunny/vivah-manager) |
-| **[CareRing](https://github.com/sahsisunny/care-ring)** | Real-time family safety & location intelligence with sub-50ms WebSockets, PostGIS geofencing & sub-1% battery drain. | `React Native` `Fastify` `PostGIS` | [Repo](https://github.com/sahsisunny/care-ring) · [Live](https://carering.sunnysahsi.com) |
-| **[GitTrackr](https://github.com/sahsisunny/gittrackr)** | Zero-database GitHub cockpit aggregating multi-repo PRs, assigned issues & sprint velocity telemetry. | `Next.js 16` `React 19` `TypeScript` | [Repo](https://github.com/sahsisunny/gittrackr) · [Live](https://gittrackr.sunnysahsi.com) |
-| **[LinkHub](https://github.com/sahsisunny/linktree)** | Open-source link-in-bio platform with live mobile preview, custom mesh theming & zero third-party trackers. | `Next.js` `MongoDB` `Tailwind` | [Repo](https://github.com/sahsisunny/linktree) · [Live](https://linkhub.sunnysahsi.com) |
+<div align="center">
+  <a href="https://github.com/sahsisunny/paisio"><img src="./assets/card-paisio.svg" width="49%" alt="Paisio" /></a>
+  <a href="https://github.com/sahsisunny/sourcebound"><img src="./assets/card-sourcebound.svg" width="49%" alt="Sourcebound" /></a>
+  <br />
+  <a href="https://github.com/sahsisunny/dewey"><img src="./assets/card-dewey.svg" width="49%" alt="Dewey" /></a>
+  <a href="https://github.com/sahsisunny/vivah-manager"><img src="./assets/card-vivah.svg" width="49%" alt="Vivah Manager" /></a>
+  <br />
+  <a href="https://github.com/sahsisunny/care-ring"><img src="./assets/card-carering.svg" width="49%" alt="CareRing" /></a>
+  <a href="https://github.com/sahsisunny/gittrackr"><img src="./assets/card-gittrackr.svg" width="49%" alt="GitTrackr" /></a>
+  <br />
+  <a href="https://github.com/sahsisunny/linktree"><img src="./assets/card-linkhub.svg" width="49%" alt="LinkHub" /></a>
+  <a href="https://sunnysahsi.com/projects"><img src="./assets/card-portfolio.svg" width="49%" alt="More on sunnysahsi.com" /></a>
+
+  <br /><br />
+  <sub>
+    <strong>Live Deployments &amp; Releases:</strong>
+    <a href="https://paisio.sunnysahsi.com">Paisio Web</a> ·
+    <a href="https://play.google.com/store/apps/details?id=com.sunnysahsi.paisio">Paisio Play Store</a> ·
+    <a href="https://github.com/sahsisunny/dewey/releases/tag/v1.0.0">Dewey v1.0.0</a> ·
+    <a href="https://carering.sunnysahsi.com">CareRing</a> ·
+    <a href="https://gittrackr.sunnysahsi.com">GitTrackr</a> ·
+    <a href="https://linkhub.sunnysahsi.com">LinkHub</a>
+  </sub>
+</div>
 
 ---
 
@@ -55,5 +70,5 @@
 ---
 
 <div align="center">
-  <sub>Case studies, architecture notes & motorcycle ride logs → <a href="https://sunnysahsi.com">sunnysahsi.com</a></sub>
+  <sub>Case studies, architecture notes &amp; motorcycle ride logs → <a href="https://sunnysahsi.com">sunnysahsi.com</a></sub>
 </div>
