@@ -1,0 +1,6 @@
+<svg width="108" height="38" viewBox="0 0 108 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="107" height="37" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <circle cx="18" cy="19" r="4" fill="#F59E0B"/>
+  <text x="30" y="23.5" fill="#E2E8F0" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Email</text>
+  <text x="94" y="23" text-anchor="end" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">↗</text>
+</svg>
