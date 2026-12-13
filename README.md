@@ -63,7 +63,7 @@
 
 <div align="center">
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sahsisunny&bg_color=090D16&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true)](https://github.com/sahsisunny)
+<a href="https://github.com/sahsisunny" target="_blank" rel="noopener noreferrer"><img src="./assets/activity.svg" alt="Contribution Activity" width="100%" /></a>
 
 </div>
 
