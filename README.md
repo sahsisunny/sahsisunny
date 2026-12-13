@@ -6,11 +6,11 @@
 
 <br /><br />
 
-<a href="https://sunnysahsi.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-sunnysahsi.com-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/sahsisunny/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-sahsisunny-090D16?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="https://x.com/sahsisunny" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-@sahsisunny-090D16?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://peerlist.io/sahsisunny" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Peerlist-sahsisunny-090D16?style=for-the-badge&logo=peerlist&logoColor=00AA45" alt="Peerlist" /></a>
-<a href="mailto:sahsisunny@gmail.com"><img src="https://img.shields.io/badge/Email-sahsisunny%40gmail.com-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://sunnysahsi.com" target="_blank" rel="noopener noreferrer"><img src="./assets/social-portfolio.svg" alt="sunnysahsi.com" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sahsisunny/" target="_blank" rel="noopener noreferrer"><img src="./assets/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://x.com/sahsisunny" target="_blank" rel="noopener noreferrer"><img src="./assets/social-x.svg" alt="@sahsisunny" /></a>&nbsp;&nbsp;
+<a href="https://peerlist.io/sahsisunny" target="_blank" rel="noopener noreferrer"><img src="./assets/social-peerlist.svg" alt="Peerlist" /></a>&nbsp;&nbsp;
+<a href="mailto:sahsisunny@gmail.com"><img src="./assets/social-email.svg" alt="Email" /></a>
 
 <br /><br />
 
