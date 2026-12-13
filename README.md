@@ -23,17 +23,17 @@
 ### Shipped & Featured
 
 <div align="center">
-  <a href="https://github.com/sahsisunny/paisio" target="_blank" rel="noopener noreferrer"><img src="./assets/card-paisio.svg" width="49%" alt="Paisio" /></a>
-  <a href="https://github.com/sahsisunny/sourcebound" target="_blank" rel="noopener noreferrer"><img src="./assets/card-sourcebound.svg" width="49%" alt="Sourcebound" /></a>
+  <a href="https://github.com/sahsisunny/paisio" target="_blank" rel="noopener noreferrer"><img src="./assets/card-paisio.svg" width="48.5%" alt="Paisio" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/sahsisunny/sourcebound" target="_blank" rel="noopener noreferrer"><img src="./assets/card-sourcebound.svg" width="48.5%" alt="Sourcebound" /></a>
   <br />
-  <a href="https://github.com/sahsisunny/dewey" target="_blank" rel="noopener noreferrer"><img src="./assets/card-dewey.svg" width="49%" alt="Dewey" /></a>
-  <a href="https://github.com/sahsisunny/vivah-manager" target="_blank" rel="noopener noreferrer"><img src="./assets/card-vivah.svg" width="49%" alt="Vivah Manager" /></a>
+  <a href="https://github.com/sahsisunny/dewey" target="_blank" rel="noopener noreferrer"><img src="./assets/card-dewey.svg" width="48.5%" alt="Dewey" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/sahsisunny/vivah-manager" target="_blank" rel="noopener noreferrer"><img src="./assets/card-vivah.svg" width="48.5%" alt="Vivah Manager" /></a>
   <br />
-  <a href="https://github.com/sahsisunny/care-ring" target="_blank" rel="noopener noreferrer"><img src="./assets/card-carering.svg" width="49%" alt="CareRing" /></a>
-  <a href="https://github.com/sahsisunny/gittrackr" target="_blank" rel="noopener noreferrer"><img src="./assets/card-gittrackr.svg" width="49%" alt="GitTrackr" /></a>
+  <a href="https://github.com/sahsisunny/care-ring" target="_blank" rel="noopener noreferrer"><img src="./assets/card-carering.svg" width="48.5%" alt="CareRing" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/sahsisunny/gittrackr" target="_blank" rel="noopener noreferrer"><img src="./assets/card-gittrackr.svg" width="48.5%" alt="GitTrackr" /></a>
   <br />
-  <a href="https://github.com/sahsisunny/linktree" target="_blank" rel="noopener noreferrer"><img src="./assets/card-linkhub.svg" width="49%" alt="LinkHub" /></a>
-  <a href="https://sunnysahsi.com/projects" target="_blank" rel="noopener noreferrer"><img src="./assets/card-portfolio.svg" width="49%" alt="More on sunnysahsi.com" /></a>
+  <a href="https://github.com/sahsisunny/linktree" target="_blank" rel="noopener noreferrer"><img src="./assets/card-linkhub.svg" width="48.5%" alt="LinkHub" /></a>&nbsp;&nbsp;
+  <a href="https://sunnysahsi.com/projects" target="_blank" rel="noopener noreferrer"><img src="./assets/card-portfolio.svg" width="48.5%" alt="More on sunnysahsi.com" /></a>
 
   <br /><br />
   <sub>
