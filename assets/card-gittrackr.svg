@@ -1,0 +1,19 @@
+<svg width="410" height="156" viewBox="0 0 410 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="409" height="155" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="20" y="21" width="4" height="18" rx="2" fill="#60A5FA"/>
+  <text x="32" y="35" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">GitTrackr</text>
+
+  <rect x="330" y="19" width="60" height="22" rx="11" fill="#10203B" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <text x="360.0" y="33.5" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">LIVE</text>
+
+  <text x="20" y="68" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Zero-database GitHub cockpit aggregating multi-repo</text>
+  <text x="20" y="88" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">PRs, assigned issues &amp; sprint velocity telemetry.</text>
+
+  <rect x="20" y="114" width="90" height="22" rx="6" fill="#161F30" stroke="#263248"/>
+  <text x="65.0" y="128.5" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Next.js 16</text>
+  <rect x="118" y="114" width="76" height="22" rx="6" fill="#161F30" stroke="#263248"/>
+  <text x="155.8" y="128.5" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">React 19</text>
+  <rect x="202" y="114" width="76" height="22" rx="6" fill="#161F30" stroke="#263248"/>
+  <text x="239.8" y="128.5" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">NextAuth</text>
+  <text x="386" y="130" text-anchor="end" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">↗</text>
+</svg>
