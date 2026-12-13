@@ -1,0 +1,28 @@
+<svg width="840" height="148" viewBox="0 0 840 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: Systems & AI -->
+  <rect x="0.5" y="0.5" width="268" height="147" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="16" y="18" width="8" height="8" rx="2" fill="#38BDF8"/>
+  <text x="32" y="26" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8">SYSTEMS &amp; AI</text>
+  <text x="16" y="56" fill="#F1F5F9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Zero-Trust Orchestration</text>
+  <text x="16" y="80" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Go services, MCP tool-calling,</text>
+  <text x="16" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">OAuth 2.0 delegated JWTs &amp;</text>
+  <text x="16" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">pgvector hybrid RRF retrieval.</text>
+
+  <!-- Card 2: Offline-First & Native -->
+  <rect x="286.5" y="0.5" width="268" height="147" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="302" y="18" width="8" height="8" rx="2" fill="#34D399"/>
+  <text x="318" y="26" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8">OFFLINE-FIRST &amp; NATIVE</text>
+  <text x="302" y="56" fill="#F1F5F9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Local-First Products</text>
+  <text x="302" y="80" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Expo SDK 58 + SQLite mobile</text>
+  <text x="302" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">apps, Swift 6 macOS tools &amp;</text>
+  <text x="302" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Apple Foundation Models.</text>
+
+  <!-- Card 3: Open Source & Touring -->
+  <rect x="572.5" y="0.5" width="267" height="147" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="588" y="18" width="8" height="8" rx="2" fill="#F59E0B"/>
+  <text x="604" y="26" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8">COMMUNITY &amp; RIDES</text>
+  <text x="588" y="56" fill="#F1F5F9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">RDS &amp; Long-Haul Touring</text>
+  <text x="588" y="80" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Core Member @ Real Dev Squad.</text>
+  <text x="588" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Solo rides: Patna → Ladakh &amp;</text>
+  <text x="588" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Patna → Rameshwaram.</text>
+</svg>
