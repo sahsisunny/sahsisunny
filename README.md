@@ -1,84 +1,67 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sunny;Full+Stack+Developer;Problem+Solver;Tech+Enthusiast" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Coding" width="400"/>
-</p>
+# Sunny Sahsi
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sahsisunny&label=Profile%20views&color=00d9ff&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sahsisunny?label=Followers&style=for-the-badge&color=00d9ff" alt="followers" />
-</p>
+**Full Stack & Systems Engineer** · Associate Full Stack Developer @ [Fountane Inc.](https://fountane.com)
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+Building production **Next.js / TypeScript** web apps, **Go** microservices, **MCP & AI agent** orchestration, **React Native** mobile apps, and **Swift** macOS tools.
 
-## 🚀 About Me
+[![Portfolio](https://img.shields.io/badge/sunnysahsi.com-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://sunnysahsi.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahsisunny/)
+[![X](https://img.shields.io/badge/X-@sahsisunny-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sahsisunny)
+[![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)](https://peerlist.io/sahsisunny)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahsisunny@gmail.com)
 
-```javascript
-const sunny = {
-    location: "Patna, Bihar, India 🇮🇳",
-    role: "Associate Full Stack Developer",
-    company: "Fountane Inc.",
-    companyWebsite: "https://fountane.com/",
-    workMode: "Remote",
-    experience: "Aug 2024 - Present",
-    currentFocus: ["React", "Next.js", "TypeScript", "Node.js", "Golang"],
-    learning: ["AWS", "Data Structures & Algorithms", "React Native"],
-    expertise: ["Web Development", "Mobile Development", "Problem Solving"],
-    askMeAbout: ["Web Dev", "Mobile Dev", "AI"],
-    hobbies: ["Coding", "Gaming", "Traveling"],
-    funFact: "I debug with console.log() and I'm not ashamed! 😄",
-};
-```
+![Followers](https://img.shields.io/github/followers/sahsisunny?style=flat-square&color=00D9FF&label=Followers)
+![Profile Views](https://komarev.com/ghpvc/?username=sahsisunny&style=flat-square&color=00D9FF&label=Profile+Views)
 
-## 💼 What I'm Up To
+</div>
 
-- 🔭 Building scalable applications with **React, Next.js, TypeScript & Golang**
-- 🌱 Expanding my skills in **AWS, DSA, React Native & Golang**
-- 👨‍💻 Open to collaborating on exciting **open source projects**
-- 💬 Always happy to help with **Web & Mobile Development & AI**
-- 📫 Reach me at: **sahsisunny@gmail.com**
+---
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+### About
 
-## 🌐 Connect With Me
+- **Currently:** Associate Full Stack Developer at **[Fountane Inc.](https://fountane.com)** (Aug 2024 – Present), architecting Go-based AI assistant services over **600+ microservice APIs** via Model Context Protocol (MCP), OAuth 2.0 delegated JWT auth, and Next.js interfaces.
+- **Open Source:** Core Member at **[Real Dev Squad](https://github.com/Real-Dev-Squad)** — shipped across Vanilla JS, Ember.js, React, Next.js, and Go.
+- **Focus Areas:** Distributed backend systems, zero-trust AI agent orchestration, offline-first mobile apps, and privacy-first developer & consumer tooling.
+- **Off the Clock:** Solo long-distance motorcycle touring across India (Patna → Ladakh, Patna → Rameshwaram) — documented at **[sunnysahsi.com/rides](https://sunnysahsi.com/rides)**.
 
-- **LinkedIn:** <a href="https://linkedin.com/in/sahsisunny" target="_blank">linkedin.com/in/sahsisunny</a>  
-- **X(Twitter):** <a href="https://x.com/sahsisunny" target="_blank">x.com/sahsisunny</a>
-- **Email:** <a href="mailto:sahsisunny@gmail.com">sahsisunny@gmail.com</a>
-- **GitHub:** <a href="https://github.com/sahsisunny" target="_blank">github.com/sahsisunny</a>
+---
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+### Featured Projects
 
-## 🛠️ Tech Stack
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Paisio](https://github.com/sahsisunny/paisio)** | Private, offline-first personal ledger, Splitwise-style group expenses, and loan/EMI manager with natural-language quick-add & encrypted backups. | `React Native` `Expo 58` `TypeScript` `SQLite` | [Repo](https://github.com/sahsisunny/paisio) · [Google Play](https://play.google.com/store/apps/details?id=com.sunnysahsi.paisio) |
+| **[Sourcebound](https://github.com/sahsisunny/sourcebound)** | Multi-user, privacy-first RAG "chat with your documents" with table-safe PDF parsing, hybrid RRF retrieval, atomic versioning & server-verified citations. | `Next.js` `Express` `PostgreSQL` `pgvector` | [Repo](https://github.com/sahsisunny/sourcebound) |
+| **[Dewey](https://github.com/sahsisunny/dewey)** | Calm, 100% on-device macOS file organizer with spatial sorting canvas, Apple Foundation Models, Vision OCR, Touch ID vault & FTS5 search. | `Swift 6` `SwiftUI` `Vision OCR` `SQLite FTS5` | [Repo](https://github.com/sahsisunny/dewey) · [Releases](https://github.com/sahsisunny/dewey/releases/tag/v1.0.0) |
+| **[Vivah Manager](https://github.com/sahsisunny/vivah-manager)** | Offline-first Indian wedding planner for rituals, budgets, guests, Vyavhar (Nyota) register, and native Android local SIM bulk SMS. | `React Native` `Expo 58` `Drizzle ORM` `SQLite` | [Repo](https://github.com/sahsisunny/vivah-manager) |
+| **[CareRing](https://github.com/sahsisunny/care-ring)** | Privacy-first real-time family location intelligence & safety platform with sub-50ms WebSocket telemetry, PostGIS geofencing & SOS alerts. | `React Native` `Fastify` `PostGIS` `WebSocket` | [Repo](https://github.com/sahsisunny/care-ring) · [Live](https://carering.sunnysahsi.com) |
+| **[GitTrackr](https://github.com/sahsisunny/gittrackr)** | Zero-database GitHub intelligence cockpit aggregating multi-repo PRs, assigned issues & sprint velocity telemetry. | `Next.js 16` `React 19` `TypeScript` `NextAuth` | [Repo](https://github.com/sahsisunny/gittrackr) · [Live](https://gittrackr.sunnysahsi.com) |
+| **[LinkHub](https://github.com/sahsisunny/linktree)** | Open-source link-in-bio platform with live mobile preview, custom mesh theming, and zero third-party trackers. | `Next.js` `MongoDB` `Tailwind CSS` | [Repo](https://github.com/sahsisunny/linktree) · [Live](https://linkhub.sunnysahsi.com) |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,nodejs,express,golang,mongodb,postgres,git,github,linux,docker" alt="Tech Stack"/>
-</p>
+---
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+### Tech Stack
 
-## 📈 Contribution Graph
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahsisunny&bg_color=0D1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
-</p>
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,go,swift,react,next,nodejs,express,postgres,mongodb,redis,sqlite,tailwind,prisma,docker,git,github,linux&perline=9)](https://sunnysahsi.com)
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+</div>
 
-## 💡 Random Dev Quote
+---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</p>
+### Activity
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=70" />
-</p>
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sahsisunny&bg_color=0D1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true)](https://github.com/sahsisunny)
 
-<p align="center">
-  Made with ❤️ by Sunny | © 2026
-</p>
+</div>
+
+---
+
+<div align="center">
+  <sub>Explore case studies, architecture notes & ride logs at <a href="https://sunnysahsi.com">sunnysahsi.com</a></sub>
+</div>
